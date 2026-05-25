@@ -1,0 +1,2177 @@
+:root {
+    --bg: #212529;
+    --bs-table-bg: #e61e4d;
+
+}
+
+.main-sect1 {
+    width: 100%;
+    height: 1150px;
+    background-color: var(--bg);
+}
+
+.sect1 {
+    background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/bg_3.jpg');
+    width: 100%;
+    height: 650px;
+    background-position: center;
+    background-size: cover;
+}
+
+
+.world {
+    padding-top: 32%;
+    color: white;
+    font-size: 36px;
+    font-weight: 600;
+}
+
+p {
+    color: rgb(166, 158, 158)
+}
+
+.date-c {
+    width: 100%;
+}
+
+.count-w {
+    width: 80%;
+    color: white;
+    font-size: 15px;
+
+}
+
+.label {
+    font-size: 45px;
+    font-weight: 0;
+}
+
+.team-vs {
+    background: linear-gradient(110deg, #0f141b 50%, #e61e4d 50%);
+    border-radius: 20px;
+    width: 100%;
+    height: 500px;
+}
+
+.tem1 {
+    width: 45%;
+    padding-top: 20px;
+}
+
+.tem1 img {
+    width: 60%;
+}
+
+.tem1 ul {
+    list-style: none;
+    color: white;
+    line-height: 2;
+}
+
+.tem1 h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+
+.tem2 {
+    width: 45%;
+    padding-top: 25px;
+}
+
+.tem2 img {
+    width: 60%;
+    height: 15%;
+    padding-bottom: 0;
+    margin-bottom: 0;
+   
+}
+
+.tem2 h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    padding-bottom: 0;
+    padding-top: 0;
+    margin-top: 0;
+}
+
+
+.tem2 ul {
+    margin-top: 0;
+    padding-top: 0;
+    list-style: none;
+    color: white;
+    line-height: 2;
+}
+
+.four {
+    color: white;
+    padding-top: 200px;
+    font-size: 20px;
+    font-weight: 900;
+    width: 15%;
+}
+
+.sect2 {
+    background-color: var(--bg);
+    padding-bottom: 50px;
+}
+
+
+
+.di1-sect2 .lat {
+    border-left: 10px solid #e61e4d;
+    padding-left: 5px;
+    font-size: 20px;
+}
+
+
+.news1 {
+    background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_1.jpg');
+    width: 80%;
+    height: 300px;
+    background-position: center;
+    background-size: cover;
+    margin: 0px auto;
+}
+
+.news1:hover {
+    background-color: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5));
+    border-bottom: 5px solid #e61e4d;
+    width: 80%;
+    height: 300px;
+    background-position: center;
+    background-size: cover;
+}
+
+.news2 {
+    background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_3.jpg');
+    width: 80%;
+    height: 300px;
+    background-position: center;
+    background-size: cover;
+    margin: 0px auto;
+}
+
+.news2:hover {
+    border-bottom: 5px solid #e61e4d;
+}
+
+.news3 {
+    background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_2.jpg');
+    width: 80%;
+    height: 300px;
+    background-position: center;
+    background-size: cover;
+    margin: 0px auto;
+
+}
+
+.news3:hover {
+    border-bottom: 5px solid #e61e4d;
+}
+
+.sub1-sect2 {
+    width: 20%;
+    height: 100px;
+
+}
+
+.sub1-sect2 img {
+    width: 90%;
+    border-radius: 50%;
+    margin-left: 10px;
+
+}
+
+.rom {
+    padding-top: 170px;
+    text-align: start;
+    margin-left: 10px;
+    text-transform: capitalize;
+    color: white;
+    font-weight: 700;
+
+}
+
+.sub2-sect2 {
+    margin-left: 15px;
+}
+
+.sub2-sect2 p:nth-child(1) {
+    font-size: 18px;
+    text-transform: capitalize;
+    color: white;
+    margin-bottom: 0;
+}
+
+.sub2-sect2 p:nth-child(2) {
+    font-size: 15px;
+    text-transform: capitalize;
+    color: rgb(182, 181, 181);
+}
+
+.sect3 {
+    width: 100%;
+    background-color: rgb(6, 6, 21);
+    height: 1000px;
+    padding-top: 50px;
+}
+
+.div1 {
+    padding: 0;
+
+    border: 1px solid gray;
+}
+
+.next {
+    width: 90%;
+    height: 40px;
+    background-color: #e61e4d;
+    border: none;
+    margin: 0 auto;
+    
+}
+
+.next p {
+    padding-top: 9px;
+    padding-left: 20px;
+    color: white;
+
+}
+
+.main-vs{
+    width: 90%;
+    margin: 10px auto;
+}
+
+.sub2 {
+    width: 45%;
+    height: 100px;
+}
+
+.sub2 img {
+    width: 50%;
+}
+
+.dec{
+    color:#e61e4d ;
+}
+
+.vs {
+    width: 10%;
+    height: 30px;
+    background-color: #e61e4d;
+    border-radius: 30%;
+  
+    left: 30%;
+}
+
+.vs p {
+    padding-bottom: 7px;
+    padding-left: 8px;
+    color: white;
+    font-weight: 500;
+}
+
+.the {
+    background-color: #e61e4d;
+}
+
+.sect4 {
+    width: 100%;
+    height: 500px;
+    background-color: var(--bg);
+}
+
+.my-slider {
+    width: 85%;
+    margin: 20px auto;
+}
+
+.ply {
+    background-color: #e61e4d;
+    width: 130px;
+    height: 50px;
+    border-radius: 50%;
+    padding-top: 5px;
+}
+
+.ply i {
+    font-size: 27px;
+}
+
+.ply2 {
+    background-color: #e61e4d;
+    width: 85px;
+    height: 55px;
+    border-radius: 50%;
+    padding-top: 6px;
+}
+
+.ply2 i {
+    font-size: 27px;
+}
+
+.ply1 {
+    background-color: #e61e4d;
+    width: 85px;
+    height: 55px;
+    border-radius: 50%;
+    padding-top: 6px;
+}
+
+.ply1 i {
+    font-size: 27px;
+}
+
+.text-w {
+    color: rgb(8, 220, 235);
+    font-weight: 600;
+}
+
+.sect5 {
+    background-color: var(--bg);
+    padding-bottom: 20px;
+}
+
+.our {
+    padding-top: 10px;
+    border-left: 15px solid #e61e4d;
+}
+
+.sub1-sect4 img {
+    height: 380px;
+}
+
+.di1-sect5 {
+    margin-bottom: 30px;
+}
+
+.sect5-c1 {
+    width: 45%;
+    margin-top: 10px;
+
+}
+
+.sect5-c1 img {
+    width: 100%;
+    border-radius: 10px;
+    height: 250px;
+}
+
+.sect5-c2 {
+    width: 45%;
+}
+
+.sect5-c2 p:nth-child(2) {
+    font-size: 18px;
+}
+
+.sect5-c2 a {
+    color: #e61e4d;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+.foo {
+    background-color: rgb(6, 6, 21);
+}
+
+.main-foo ul li {
+    list-style: none;
+
+}
+
+ul a {
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+    margin-left: 0;
+
+}
+
+.div-foo {
+    width: 80%;
+    margin: 0 auto;
+    padding-bottom: 10px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.div-foo span {
+    color: #e61e4d;
+}
+
+@media (min-width:576px) {
+
+    .main-sect1 {
+        width: 100%;
+        height: 1150px;
+    }
+
+    .sect1 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/bg_3.jpg');
+        width: 100%;
+        height: 900px;
+        background-position: center;
+        background-size: cover;
+    }
+
+
+    .world {
+        padding-top: 32%;
+        color: white;
+        font-size: 50px;
+        font-weight: 600;
+    }
+
+    p {
+        color: rgb(166, 158, 158)
+    }
+
+    .date-c {
+        width: 100%;
+    }
+
+    .count-w {
+        width: 80%;
+        color: white;
+        font-size: 15px;
+        padding-right: 20px;
+
+    }
+
+    .label {
+        font-size: 45px;
+        font-weight: 0;
+    }
+
+    .bk .btn {
+        background-color: #e61e4d;
+        padding: 10px 13px;
+        border: none;
+        border-radius: 3px;
+
+    }
+
+    .bk .btn:hover {
+        background-color: transparent;
+        border: 2px solid white;
+    }
+
+    .lm .btn1 {
+        background-color: transparent;
+        border: none;
+        padding: 10px 13px;
+    }
+
+    .lm .btn1 a {
+        font-size: 17px;
+    }
+
+    .team-vs {
+        background: linear-gradient(110deg, #0f141b 50%, #e61e4d 50%);
+        border-radius: 20px;
+        width: 85%;
+        height: 350px;
+        margin-top: 200px;
+        position: absolute;
+        left: 40px;
+        top: 500px;
+    }
+
+    .tem1 {
+        width: 45%;
+        padding-top: 20px;
+    }
+
+    .tem1 img {
+        width: 60%;
+    }
+
+    .tem1 ul {
+        list-style: none;
+        color: white;
+        line-height: 2;
+    }
+
+    .tem1 h3 {
+        color: white;
+        font-weight: 700;
+        font-size: 18px;
+    }
+
+
+    .tem2 {
+        width: 45%;
+        padding-top: 20px;
+    }
+
+    .tem2 img {
+        width: 80%;
+        height: 35%;
+        padding-top: 20px;
+
+    }
+
+    .tem2 h3 {
+        color: white;
+        font-weight: 700;
+        font-size: 18px;
+        padding-bottom: 0;
+        padding-top: 0;
+        margin-top: 0;
+    }
+
+
+    .tem2 ul {
+        margin-top: 0;
+        padding-top: 0;
+        list-style: none;
+        color: white;
+        line-height: 2;
+    }
+
+    .four {
+        color: white;
+        padding-top: 150px;
+        font-size: 35px;
+        font-weight: 900;
+        width: 14%;
+
+    }
+
+    .sect2 {
+        background-color: var(--bg);
+        padding-bottom: 70px;
+    }
+
+    .di1-sect2 .lat {
+        border-left: 10px solid #e61e4d;
+        padding-left: 5px;
+        font-size: 20px;
+    }
+
+
+    .news1 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_1.jpg');
+        width: 80%;
+        height: 450px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px auto;
+    }
+
+    .news1:hover {
+        background-color: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5));
+        border-bottom: 5px solid #e61e4d;
+        width: 80%;
+        height: 450px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .news2 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_3.jpg');
+        width: 80%;
+        height: 450px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px auto;
+    }
+
+    .news2:hover {
+        border-bottom: 5px solid #e61e4d;
+    }
+
+    .news3 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_2.jpg');
+        width: 80%;
+        height: 450px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px auto;
+
+    }
+
+    .news3:hover {
+        border-bottom: 5px solid #e61e4d;
+    }
+
+    .sub1-sect2 {
+        width: 20%;
+        height: 100px;
+
+    }
+
+    .sub1-sect2 img {
+        width: 90%;
+        border-radius: 50%;
+        margin-left: 90px;
+
+    }
+
+    .rom {
+        padding-top: 290px;
+        text-align: center;
+        margin-left: 10px;
+        text-transform: capitalize;
+        color: white;
+        font-weight: 700;
+
+    }
+
+    .sub2-sect2 {
+        margin-left: 100px;
+
+    }
+
+    .sub2-sect2 p:nth-child(1) {
+        font-size: 18px;
+        text-transform: capitalize;
+        color: white;
+        margin-bottom: 0;
+    }
+
+    .sub2-sect2 p:nth-child(2) {
+        font-size: 15px;
+        text-transform: capitalize;
+        color: rgb(182, 181, 181);
+    }
+
+    .sect3 {
+        width: 100%;
+        background-color: rgb(6, 6, 21);
+        height: 950px;
+        padding-top: 50px;
+    }
+
+    .div1 {
+        padding: 0;
+
+        border: 1px solid gray;
+    }
+
+    .next {
+        width: 100%;
+        height: 40px;
+        background-color: #e61e4d;
+        border: none;
+    }
+
+    .next p {
+        padding-top: 9px;
+        padding-left: 20px;
+        color: white;
+
+    }
+
+    .sub2 {
+        width: 50%;
+        height: 100px;
+    }
+
+    .sub2 img {
+        width: 50%;
+
+    }
+
+    .vs {
+        width: 65px;
+        height: 30px;
+        background-color: #e61e4d;
+        border-radius: 30%;
+        padding-left: 15px;
+    }
+
+    .vs p {
+        padding-bottom: 7px;
+        padding-left: 7px;
+        color: white;
+        font-weight: 500;
+    }
+
+    .the {
+        background-color: #e61e4d;
+    }
+
+    .sect4 {
+
+        height: 600px;
+        background-color: var(--bg);
+    }
+
+    .sub1-sect4 img {
+        height: 500px;
+    }
+
+
+    .ply {
+        background-color: #e61e4d;
+        width: 80px;
+        height: 55px;
+        border-radius: 50%;
+        padding-top: 7px;
+    }
+
+    .ply i {
+        font-size: 27px;
+
+    }
+
+    .ply2 {
+        background-color: #e61e4d;
+        width: 65px;
+        height: 55px;
+        border-radius: 50%;
+        padding-top: 5px;
+    }
+
+    .ply2 i {
+        font-size: 27px;
+    }
+
+    .ply1 {
+        background-color: #e61e4d;
+        width: 65px;
+        height: 55px;
+        border-radius: 50%;
+        padding-top: 5px;
+    }
+
+    .ply1 i {
+        font-size: 27px;
+    }
+
+    .text-w {
+        margin-left: 10px;
+        margin-top: 5px;
+        font-size: 25px;
+    }
+
+    .sect5 {
+        background-color: var(--bg);
+        padding-bottom: 20px;
+    }
+
+    .our {
+        padding-top: 10px;
+        border-left: 15px solid #e61e4d;
+    }
+
+
+    .di1-sect5 {
+        margin-bottom: 30px;
+    }
+
+    .sect5-c1 {
+        width: 45%;
+        margin-top: 10px;
+
+    }
+
+    .sect5-c1 img {
+        width: 100%;
+        border-radius: 10px;
+        height: 250px;
+    }
+
+    .sect5-c2 {
+        width: 45%;
+    }
+
+    .sect5-c2 small {
+        font-size: 15px;
+    }
+
+    .sect5-c2 p:nth-child(2) {
+        font-size: 20px;
+    }
+
+    .sect5-c2 p:nth-child(3) {
+        font-size: 16px;
+    }
+
+    .sect5-c2 a {
+        color: #e61e4d;
+        text-decoration: none;
+        text-transform: capitalize;
+    }
+
+    .foo {
+        background-color: rgb(6, 6, 21);
+    }
+
+    ul {
+        list-style: none;
+
+    }
+
+    ul a {
+        text-decoration: none;
+        color: white;
+        text-transform: capitalize;
+    }
+
+    .div-foo {
+        width: 80%;
+        margin: 0 auto;
+        padding-bottom: 10px;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .div-foo span {
+        color: #e61e4d;
+    }
+}
+
+@media (min-width:768px) {
+    .sect1 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/bg_3.jpg');
+        width: 100%;
+        height: 930px;
+        background-position: center;
+        background-size: cover;
+    }
+
+
+    .world {
+        padding-top: 32%;
+        color: white;
+        font-size: 50px;
+        font-weight: 600;
+    }
+
+    p {
+        color: rgb(166, 158, 158)
+    }
+
+    .date-c {
+        width: 100%;
+
+    }
+
+    .count-w {
+        width: 80%;
+        color: white;
+        font-size: 20px;
+
+    }
+
+    .team-vs {
+        background: linear-gradient(110deg, #0f141b 50%, #e61e4d 50%);
+        border-radius: 20px;
+        width: 80%;
+        height: 390px;
+        position: absolute;
+        left: 80px;
+
+    }
+
+    .tem1 {
+        width: 45%;
+        padding-top: 20px;
+    }
+
+    .tem1 img {
+        width: 60%;
+
+    }
+
+    .tem1 h3 {
+        color: white;
+        font-weight: 700;
+        font-size: 18px;
+    }
+
+    .tem1 ul {
+        list-style: none;
+        color: white;
+
+    }
+
+
+    .tem2 {
+        width: 45%;
+        padding-top: 20px;
+    }
+
+    .tem2 img {
+        width: 70%;
+        height: 42%;
+
+
+    }
+
+    .tem2 h3 {
+        color: white;
+        font-weight: 700;
+        font-size: 18px;
+        padding-bottom: 0;
+        margin-top: 10px;
+        margin-bottom: 0;
+    }
+
+
+    .tem2 ul {
+        margin-top: 0;
+        padding-top: 0;
+        list-style: none;
+        color: white;
+        line-height: 2;
+
+        padding-left: 0;
+
+    }
+
+    .four {
+        color: white;
+        padding-top: 170px;
+        font-size: 35px;
+        font-weight: 900;
+    }
+
+    .sect2 {
+        background-color: var(--bg);
+        padding-bottom: 80px;
+    }
+
+
+
+    .di1-sect2 .lat {
+        border-left: 10px solid #e61e4d;
+        padding-left: 5px;
+        font-size: 20px;
+    }
+
+
+    .news1 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_1.jpg');
+        width: 33%;
+        height: 350px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px;
+    }
+
+    .news1:hover {
+        background-color: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5));
+        border-bottom: 5px solid #e61e4d;
+        width: 33%;
+        height: 350px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .news2 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_3.jpg');
+        width: 33%;
+        height: 350px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px;
+    }
+
+    .news2:hover {
+        border-bottom: 5px solid #e61e4d;
+    }
+
+    .news3 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_2.jpg');
+        width: 33%;
+        height: 350px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px auto;
+
+    }
+
+    .news3:hover {
+        border-bottom: 5px solid #e61e4d;
+    }
+
+    .sub1-sect2 {
+        width: 20%;
+        height: 100px;
+
+    }
+
+    .sub1-sect2 img {
+        width: 90%;
+        border-radius: 50%;
+        margin-left: 10px;
+    }
+
+    .rom {
+        padding-top: 200px;
+        text-align: center;
+        margin-left: 10px;
+        text-transform: capitalize;
+        color: white;
+        font-weight: 700;
+
+    }
+
+    .sub2-sect2 {
+        margin-left: 20px;
+
+    }
+
+    .sub2-sect2 p:nth-child(1) {
+        font-size: 18px;
+        text-transform: capitalize;
+        color: white;
+        margin-bottom: 0;
+    }
+
+    .sub2-sect2 p:nth-child(2) {
+        font-size: 15px;
+        text-transform: capitalize;
+        color: rgb(182, 181, 181);
+    }
+
+    .sect3 {
+        width: 100%;
+        background-color: rgb(6, 6, 21);
+        height: 1000px;
+        padding-top: 70px;
+    }
+
+    .div1 {
+        padding: 0;
+
+        border: 1px solid gray;
+    }
+
+    .next {
+        width: 100%;
+        height: 40px;
+        background-color: #e61e4d;
+        border: none;
+    }
+
+    .next p {
+        padding-top: 9px;
+        padding-left: 20px;
+        color: white;
+
+    }
+
+    .sub2 {
+        width: 50%;
+        height: 100px;
+    }
+
+    .sub2 img {
+        width: 50%;
+
+    }
+
+    .sub2 p {
+        font-size: 18px;
+    }
+
+    .vs {
+        width: 60px;
+        height: 65px;
+        background-color: #e61e4d;
+        border-radius: 30%;
+        font-size: 40px;
+        padding-left: 3px;
+    }
+
+    .vs p {
+        padding-bottom: 7px;
+        padding-left: 7px;
+        color: white;
+        font-weight: 500;
+    }
+
+    .the {
+        background-color: #e61e4d;
+    }
+
+    .sect4 {
+
+        height: 600px;
+        background-color: var(--bg);
+    }
+
+    .sub1-sect4 {
+        width: 100%;
+        margin-top: 50px;
+
+    }
+
+    .sub1-sect4 img {
+        height: 400px;
+    }
+
+
+    .ply {
+        background-color: #e61e4d;
+        width: 30%;
+        height: 45px;
+        border-radius: 50%;
+        padding-top: 6px;
+        margin-top: 25px;
+    }
+
+    .ply i {
+        font-size: 20px;
+    }
+
+    .ply2 {
+        background-color: #e61e4d;
+        width: 30%;
+        height: 45px;
+        border-radius: 50%;
+        padding-top: 6px;
+        margin-top: 25px;
+    }
+
+    .ply2 i {
+        font-size: 20px;
+    }
+
+    .ply1 {
+        background-color: #e61e4d;
+        width: 30%;
+        height: 45px;
+        border-radius: 50%;
+        padding-top: 6px;
+        margin-top: 25px;
+    }
+
+    .ply1 i {
+        font-size: 20px;
+    }
+
+    .text-w {
+        font-size: 25px;
+        color: rgb(14, 13, 13);
+        font-weight: 800;
+        width: 70%;
+        line-height: 1;
+    }
+
+    .sect5 {
+        background-color: var(--bg);
+        padding-bottom: 20px;
+    }
+
+    .our {
+        padding-top: 10px;
+        border-left: 15px solid #e61e4d;
+    }
+
+
+    .di1-sect5 {
+        margin-bottom: 50px;
+    }
+
+    .sect5-c1 {
+        width: 45%;
+        margin-top: 10px;
+    }
+
+    .sect5-c1 img {
+        width: 100%;
+        border-radius: 10px;
+        height: 350px;
+    }
+
+    .sect5-c2 {
+        width: 45%;
+        margin-top: 20px;
+    }
+
+    .sect5-c2 small {
+        font-size: 18px;
+    }
+
+    .sect5-c2 p:nth-child(2) {
+        font-size: 28px;
+    }
+
+    .sect5-c2 p:nth-child(3) {
+        font-size: 20px;
+    }
+
+    .sect5-c2 a {
+        color: #e61e4d;
+        text-decoration: none;
+        text-transform: capitalize;
+        font-size: 20px;
+    }
+
+    .foo {
+        background-color: rgb(6, 6, 21);
+    }
+
+    ul {
+        list-style: none;
+
+    }
+
+    ul a {
+        text-decoration: none;
+        color: white;
+        text-transform: capitalize;
+    }
+
+    .div-foo {
+        width: 80%;
+        margin: 0 auto;
+        padding-bottom: 10px;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .div-foo span {
+        color: #e61e4d;
+    }
+}
+
+
+@media (min-width:992px) {
+
+    .main-sect1 {
+        width: 100%;
+        height: 1200px;
+    }
+
+    .sect1 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/bg_3.jpg');
+        width: 100%;
+        height: 950px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .ul1 li:hover {
+        border-bottom: 2px solid white;
+    }
+
+    .world {
+        padding-top: 5%;
+        color: white;
+        font-size: 50px;
+        font-weight: 600;
+    }
+
+    .lor {
+        color: rgb(166, 158, 158);
+        width: 40%;
+        text-align: start;
+        font-size: 20px;
+    }
+
+
+    .date-c {
+        width: 40%;
+        text-align: right;
+
+    }
+
+    .div-btn {
+        margin-right: 15%;
+    }
+
+    .count-w {
+        width: 80%;
+        color: white;
+        font-size: 25px;
+    }
+
+    .team-vs {
+        background: linear-gradient(110deg, #0f141b 50%, #e61e4d 50%);
+        border-radius: 20px;
+        width: 80%;
+        height: 400px;
+        position: absolute;
+        left: 80px;
+    }
+
+
+    .tem1 {
+        width: 30%;
+        padding-top: 20px;
+        text-align: center;
+    }
+
+    .tem1 img {
+        width: 50%;
+        margin: 5px auto;
+    }
+
+    .tem1 h3 {
+        text-align: center;
+    }
+
+    .tem1 ul {
+        list-style: none;
+        color: white;
+        line-height: 2;
+        text-align: center;
+    }
+
+    .tem1 h3 {
+        color: white;
+
+    }
+
+
+    .tem2 {
+        width: 40%;
+        padding-top: 10px;
+        text-align: left;
+
+    }
+
+    .tem2 h3 {
+        color: white;
+        width: 50%;
+     padding-left: 0;
+    }
+
+    .tem2 img {
+        width: 40%;
+        height: 150px;
+    }
+
+    .tem2 ul {
+        list-style: none;
+        color: white;
+        line-height: 2;
+        margin-left: 30px;
+    }
+
+    .four {
+
+        color: white;
+        padding-top: 150px;
+        font-size: 40px;
+        font-weight: 800;
+        text-align: center;
+        padding-left: 30px;
+    }
+
+    .sect2 {
+        background-color: var(--bg);
+
+        padding-bottom: 40px;
+    }
+
+
+
+    .di1-sect2 .lat {
+        border-left: 10px solid #e61e4d;
+        padding-left: 5px;
+        font-size: 30px;
+    }
+
+
+    .news1 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_1.jpg');
+        width: 33%;
+        height: 400px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px;
+    }
+
+    .news1:hover {
+        background-color: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5));
+        border-bottom: 5px solid #e61e4d;
+        width: 33%;
+        height: 400px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .news2 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_3.jpg');
+        width: 33%;
+        height: 400px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px;
+    }
+
+    .news2:hover {
+        border-bottom: 5px solid #e61e4d;
+    }
+
+    .news3 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_2.jpg');
+        width: 33%;
+        height: 400px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px auto;
+
+    }
+
+    .news3:hover {
+        border-bottom: 5px solid #e61e4d;
+    }
+
+    .sub1-sect2 {
+        width: 20%;
+        height: 100px;
+
+    }
+
+    .sub1-sect2 img {
+        width: 90%;
+        border-radius: 50%;
+        margin-left: 10px;
+
+
+    }
+
+    .rom {
+        padding-top: 230px;
+        text-align: center;
+        margin-left: 10px;
+        text-transform: capitalize;
+        color: white;
+        font-weight: 600;
+        font-size: 25px;
+
+    }
+
+    .sub2-sect2 {
+        margin-left: 20px;
+
+    }
+
+    .sub2-sect2 p:nth-child(1) {
+        font-size: 20px;
+        text-transform: capitalize;
+        color: white;
+        margin-bottom: 0;
+    }
+
+    .sub2-sect2 p:nth-child(2) {
+        font-size: 15px;
+        text-transform: capitalize;
+        color: rgb(182, 181, 181);
+    }
+
+    .sect3 {
+        width: 100%;
+        background-color: rgb(6, 6, 21);
+        height: 600px;
+        padding-top: 50px;
+    }
+
+    .div1 {
+        padding: 0;
+
+        border: 1px solid gray;
+    }
+
+    .next {
+        width: 100%;
+        height: 40px;
+        background-color: #e61e4d;
+        border: none;
+    }
+
+    .next p {
+        padding-top: 9px;
+        padding-left: 20px;
+        color: white;
+
+    }
+
+    .sub2 {
+        width: 50%;
+        height: 100px;
+    }
+
+    .sub2 img {
+        width: 50%;
+
+    }
+
+    .sub2 p {
+        font-size: 18px;
+    }
+
+    .vs {
+        width: 60px;
+        height: 60px;
+        background-color: #e61e4d;
+        border-radius: 30%;
+        font-size: 40px;
+    }
+
+    .vs p {
+        padding-bottom: 7px;
+        padding-left: 7px;
+        color: white;
+        font-weight: 500;
+    }
+
+    .the {
+        background-color: #e61e4d;
+    }
+
+    .sect4 {
+
+        height: 700px;
+        background-color: var(--bg);
+    }
+
+
+    .sub1-sect4 img {
+        height: 500px;
+
+    }
+
+
+    .ply {
+        background-color: #e61e4d;
+        width: 75px;
+        height: 55px;
+        border-radius: 50%;
+        padding-top: 6px;
+        margin-top: 25px;
+    }
+
+    .ply i {
+        font-size: 27px;
+    }
+
+    .ply2 {
+        background-color: #e61e4d;
+        width: 75px;
+        height: 55px;
+        border-radius: 50%;
+        padding-top: 6px;
+        margin-top: 25px;
+    }
+
+    .ply2 i {
+        font-size: 27px;
+    }
+
+    .ply1 {
+        background-color: #e61e4d;
+        width: 75px;
+        height: 55px;
+        border-radius: 50%;
+        padding-top: 6px;
+        margin-top: 25px;
+    }
+
+    .ply1 i {
+        font-size: 27px;
+    }
+
+    .text-w {
+        font-size: 35px;
+        color: rgb(10, 10, 10);
+        font-weight: 700;
+    }
+
+    .sect5 {
+        background-color: var(--bg);
+        padding-bottom: 20px;
+    }
+
+    .our {
+        padding-top: 10px;
+        border-left: 15px solid #e61e4d;
+    }
+
+
+    .di1-sect5 {
+        margin-bottom: 30px;
+        width: 45%;
+
+    }
+
+    .sect5-c1 {
+        width: 45%;
+        margin-top: 10px;
+
+    }
+
+    .sect5-c1 img {
+        width: 100%;
+        border-radius: 10px;
+        height: 350px;
+    }
+
+    .sect5-c2 {
+        width: 45%;
+        margin-top: 20px;
+    }
+
+    .sect5-c2 small {
+        font-size: 15px;
+        font-weight: 800;
+        color: rgb(73, 70, 70);
+    }
+
+    .sect5-c2 p:nth-child(2) {
+        font-size: 28px;
+    }
+
+    .sect5-c2 p:nth-child(3) {
+        font-size: 20px;
+    }
+
+    .sect5-c2 a {
+        color: #e61e4d;
+        text-decoration: none;
+        text-transform: capitalize;
+        font-size: 20px;
+    }
+
+    .foo {
+        background-color: rgb(6, 6, 21);
+    }
+
+    ul {
+        list-style: none;
+
+    }
+
+    ul a {
+        text-decoration: none;
+        color: white;
+        text-transform: capitalize;
+    }
+
+    .div-foo {
+        width: 80%;
+        margin: 0 auto;
+        padding-bottom: 10px;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .div-foo span {
+        color: #e61e4d;
+    }
+}
+
+
+@media (min-width:1200px) {
+
+    .sect4 {
+
+        height: 700px;
+        background-color: var(--bg);
+    }
+
+
+    .sub1-sect4 img {
+        height: 500px;
+
+    }
+
+
+    .ply {
+        background-color: #e61e4d;
+        width: 75px;
+        height: 55px;
+        border-radius: 50%;
+        padding-top: 6px;
+        margin-top: 25px;
+    }
+
+    .ply i {
+        font-size: 27px;
+    }
+
+    .ply2 {
+        background-color: #e61e4d;
+        width: 70px;
+        height: 59px;
+        border-radius: 50%;
+        padding-top: 7px;
+        margin-top: 25px;
+    }
+
+    .ply2 i {
+        font-size: 27px;
+    }
+
+    .ply1 {
+        background-color: #e61e4d;
+        width: 70px;
+        height: 59px;
+        border-radius: 50%;
+        padding-top: 7px;
+        margin-top: 25px;
+    }
+
+    .ply1 i {
+        font-size: 27px;
+    }
+
+    .text-w {
+        font-size: 35px;
+        color: rgb(10, 10, 10);
+        font-weight: 700;
+    }
+
+
+}
+
+@media (min-width:1400px) {
+    .sect1 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/bg_3.jpg');
+        width: 100%;
+        height: 950px;
+        background-position: center;
+        background-size: cover;
+    }
+
+
+    .world {
+        padding-top: 3%;
+        color: white;
+        font-size: 50px;
+        font-weight: 700;
+    }
+
+    .lor {
+        color: rgb(166, 158, 158);
+        width: 30%;
+        text-align: start;
+        margin-left: 70%;
+        font-size: 20px;
+    }
+
+
+    .date-c {
+        width: 30%;
+
+    }
+
+    .div-btn {
+        margin-right: 12%;
+    }
+
+    .count-w {
+        width: 80%;
+        color: white;
+        font-size: 25px;
+    }
+
+    .team-vs {
+        background: linear-gradient(110deg, #0f141b 50%, #e61e4d 50%);
+        border-radius: 20px;
+        width: 80%;
+        height: 400px;
+        position: absolute;
+        left: 130px;
+    }
+
+
+    .tem1 {
+        width: 25%;
+        padding-top: 20px;
+        text-align: center;
+    }
+
+    .tem1 img {
+        width: 50%;
+    }
+
+    .tem1 ul {
+        list-style: none;
+        color: white;
+        line-height: 2;
+        text-align: left;
+    }
+
+    .tem1 h3 {
+        color: white;
+        text-align: left;
+      
+    }
+
+
+    .tem2 {
+        width: 25%;
+        padding-top: 10px;
+        text-align: center;
+
+    }
+
+    .tem2 h3 {
+        color: white;
+    }
+
+    .tem2 img {
+        width: 70%;
+       margin-left: 50px;
+    }
+
+    .tem2 ul {
+        list-style: none;
+        color: white;
+        line-height: 2;
+    }
+
+    .four {
+        color: white;
+        padding-top: 150px;
+        font-size: 40px;
+        font-weight: 800;
+        padding-left: 0;
+   
+       
+    }
+
+    .sect2 {
+        background-color: var(--bg);
+        width: 100%;
+        padding-bottom: 70px;
+    }
+
+    .di1-sect2 {
+        width: 85%;
+        margin: 10px auto;
+    }
+
+    .di1-sect2 .lat {
+        border-left: 10px solid #e61e4d;
+        padding-left: 5px;
+        font-size: 30px;
+        margin-bottom: 30px;
+    }
+
+
+
+    .news1 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_1.jpg');
+        width: 33%;
+        height: 400px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px;
+    }
+
+    .news1:hover {
+        background-color: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5));
+        border-bottom: 5px solid #e61e4d;
+        width: 33%;
+        height: 400px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .news2 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_3.jpg');
+        width: 33%;
+        height: 400px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px;
+    }
+
+    .news2:hover {
+        border-bottom: 5px solid #e61e4d;
+    }
+
+    .news3 {
+        background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgb(0, 0, 0, 0.5)), url('https://themewagon.github.io/soccer/images/img_2.jpg');
+        width: 33%;
+        height: 400px;
+        background-position: center;
+        background-size: cover;
+        margin: 0px;
+
+    }
+
+    .news3:hover {
+        border-bottom: 5px solid #e61e4d;
+    }
+
+    .sub1-sect2 {
+        width: 20%;
+        height: 100px;
+
+    }
+
+    .sub1-sect2 img {
+        width: 90%;
+        border-radius: 50%;
+        margin-left: 10px;
+
+
+    }
+
+    .rom {
+        padding-top: 230px;
+        text-align: center;
+        margin-left: 10px;
+        text-transform: capitalize;
+        color: white;
+        font-weight: 600;
+        font-size: 25px;
+
+    }
+
+    .sub2-sect2 {
+        margin-left: 20px;
+
+    }
+
+    .sub2-sect2 p:nth-child(1) {
+        font-size: 20px;
+        text-transform: capitalize;
+        color: white;
+        margin-bottom: 0;
+    }
+
+    .sub2-sect2 p:nth-child(2) {
+        font-size: 15px;
+        text-transform: capitalize;
+        color: rgb(182, 181, 181);
+    }
+
+    .sect3 {
+        width: 100%;
+        background-color: rgb(6, 6, 21);
+        height: 650px;
+        padding-top: 70px;
+    }
+
+    .div1 {
+        padding: 0;
+
+        border: 1px solid gray;
+    }
+
+    .next {
+        width: 100%;
+        height: 40px;
+        background-color: #e61e4d;
+        border: none;
+    }
+
+    .next p {
+        padding-top: 9px;
+        padding-left: 20px;
+        color: white;
+
+    }
+
+    .sub2 {
+        width: 50%;
+        height: 100px;
+    }
+
+    .sub2 img {
+        width: 50%;
+
+    }
+
+    .sub2 p {
+        font-size: 18px;
+    }
+
+    .vs {
+        width: 60px;
+        height: 60px;
+        background-color: #e61e4d;
+        border-radius: 30%;
+        font-size: 40px;
+    }
+
+    .vs p {
+        padding-bottom: 7px;
+        padding-left: 7px;
+        color: white;
+        font-weight: 500;
+    }
+
+
+    .sect3 {
+        width: 100%;
+    }
+
+
+
+    .di1-sect3 {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .sect4 {
+        width: 100%;
+        height: 700px;
+        background-color: var(--bg);
+        padding-top: 70px; 
+    }
+
+    .di1-sect4 {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+
+    .sub1-sect4 img {
+        height: 400px;
+
+    }
+
+
+    .ply {
+        background-color: #e61e4d;
+        width: 50px;
+        height: 40px;
+        border-radius: 50%;
+        padding-top: 4px;
+        margin-top: 25px;
+        
+    }
+
+    .ply i {
+        font-size: 20px;
+    }
+
+    .ply2 {
+        background-color: #e61e4d;
+        width: 60px;
+        height: 40px;
+        border-radius: 50%;
+        padding-top: 4px;
+        margin-top: 25px;
+        margin-right: 15px;
+    }
+
+    .ply2 i {
+        font-size: 20px;
+    }
+
+    .ply1 {
+        background-color: #e61e4d;
+        width: 55px;
+        height: 40px;
+        border-radius: 50%;
+        padding-top: 4px;
+        margin-top: 25px;
+        margin-right: 15px;
+    }
+
+    .ply1 i {
+        font-size: 20px;
+    }
+
+    .text-w {
+        font-size: 30px;
+        color: rgb(10, 10, 10);
+        font-weight: 800;
+
+    }
+
+    .sect5 {
+        background-color: var(--bg);
+        padding-bottom: 20px;
+        width: 100%;
+    }
+
+    .main-sect5 {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    .our {
+        padding-top: 10px;
+        border-left: 15px solid #e61e4d;
+    }
+
+
+    .di1-sect5 {
+        margin-bottom: 30px;
+        width: 45%;
+
+    }
+
+    .sect5-c1 {
+        width: 45%;
+        margin-top: 10px;
+
+    }
+
+    .sect5-c1 img {
+        width: 100%;
+        border-radius: 10px;
+        height: 350px;
+    }
+
+    .sect5-c2 {
+        width: 45%;
+        margin-top: 20px;
+    }
+
+    .sect5-c2 small {
+        font-size: 18px;
+    }
+
+    .sect5-c2 p:nth-child(2) {
+        font-size: 28px;
+    }
+
+    .sect5-c2 p:nth-child(3) {
+        font-size: 20px;
+    }
+
+    .sect5-c2 a {
+        color: #e61e4d;
+        text-decoration: none;
+        text-transform: capitalize;
+        font-size: 20px;
+    }
+
+    .foo {
+        background-color: rgb(6, 6, 21);
+        width: 100%;
+    }
+
+    .main-foo {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    ul {
+        list-style: none;
+
+
+    }
+
+    ul a {
+        text-decoration: none;
+        color: white;
+        text-transform: capitalize;
+
+    }
+
+    .div-foo {
+        width: 80%;
+        margin: 10px auto;
+        padding-bottom: 10px;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .div-foo span {
+        color: #e61e4d;
+    }
+
+}
